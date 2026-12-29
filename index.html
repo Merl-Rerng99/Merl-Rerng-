@@ -3237,12 +3237,114 @@ https://example-bot.com/ep3.mp4" class="w-full bg-cinema-bg border border-cinema
       showPostStatus("បានទាញយក index.html ថ្មីរួចរាល់! សូមយកទៅជំនួសឯកសារចាស់ មុននឹង Upload ទៅ Hosting។");
     }
 
+    const REMOTE_MOVIES_API_URL = "https://api.github.com/repos/Merl-Rerng99/Merl-Rerng-/contents/movies.json?ref=main";
+    const REMOTE_MOVIES_JSON_URL = "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/main/movies.json";
+
+    function normalizeRemoteMovie(item) {
+      if (!item || typeof item !== "object") return null;
+      const rawCat = String(item.category || "រឿងសម័យ").trim();
+      const upperCat = rawCat.toUpperCase();
+      let category = rawCat;
+      let statusText = String(item.statusText || "").trim();
+
+      if (upperCat.includes("VIP")) {
+        if (!statusText) statusText = "VIP";
+        if (rawCat === "រឿង VIP") category = "រឿងសម័យ";
+      } else if (upperCat.includes("FREE") || rawCat.includes("ហ្វ្រី")) {
+        if (!statusText) statusText = "មើលហ្វ្រី";
+        if (rawCat === "មើលហ្វ្រី (FREE)") category = "រឿងសម័យ";
+      } else if (!statusText) {
+        statusText = "កំពុងបញ្ចាំង";
+      }
+
+      const cornerBadge = String(item.cornerBadge ?? item.statusBadge ?? "").trim();
+      const duration = String(item.duration ?? item.episodeInfo ?? "").trim();
+      const videoUrl = String(item.videoUrl || "").trim();
+
+      let episodes = Array.isArray(item.episodes) ? item.episodes : [];
+      if (episodes.length === 0 && videoUrl) {
+        episodes = [
+          {
+            ep: 1,
+            servers: [{ name: "Server 1", url: videoUrl }],
+          },
+        ];
+      }
+
+      return {
+        id: item.id || Date.now(),
+        title: String(item.title || "").trim(),
+        category,
+        statusText,
+        duration,
+        cornerBadge,
+        poster: String(item.poster || "").trim(),
+        episodes,
+        _source: "github",
+      };
+    }
+
+    async function fetchRemoteMoviesJson() {
+      // 1) Try GitHub Contents API first (instant updates, no 5-min raw CDN cache)
+      try {
+        const apiRes = await fetch(`${REMOTE_MOVIES_API_URL}&t=${Date.now()}`, {
+          cache: "no-store",
+          headers: { Accept: "application/vnd.github.raw+json" },
+        });
+        if (apiRes.ok) {
+          const data = await apiRes.json();
+          if (Array.isArray(data)) return data;
+        }
+      } catch {}
+
+      // 2) Fallback to raw.githubusercontent.com
+      const rawRes = await fetch(`${REMOTE_MOVIES_JSON_URL}?t=${Date.now()}`, {
+        cache: "no-store",
+      });
+      if (!rawRes.ok) return null;
+      return await rawRes.json();
+    }
+
+    async function syncMoviesFromGitHub() {
+      try {
+        const remoteList = await fetchRemoteMoviesJson();
+        if (!Array.isArray(remoteList) || remoteList.length === 0) return;
+
+        const normalized = remoteList
+          .map(normalizeRemoteMovie)
+          .filter((d) => d && d.title);
+        if (normalized.length === 0) return;
+
+        const current = getAllDramas();
+        const remoteById = new Map(normalized.map((m) => [String(m.id), m]));
+
+        // Keep existing local dramas (updated if edited in movies.json)
+        const updatedExisting = current.map((d) => {
+          const match = remoteById.get(String(d.id));
+          return match ? { ...d, ...match } : d;
+        });
+
+        const existingIds = new Set(current.map((d) => String(d.id)));
+        const brandNew = normalized.filter((m) => !existingIds.has(String(m.id)));
+
+        inMemoryDramas = [...brandNew, ...updatedExisting];
+        renderHeroBanner();
+        renderContinueWatching();
+        renderDramas();
+        if (isAdminUnlocked()) renderCustomDramasList();
+      } catch (err) {
+        console.warn("Could not sync movies.json from GitHub:", err);
+      }
+    }
+
     /* ==================== INIT ==================== */
     document.getElementById("year-now").textContent = toKhmerNum(new Date().getFullYear());
     renderHeroBanner();
     renderContinueWatching();
     renderDramas();
-    syncDramasFromIDB();
+    syncDramasFromIDB().finally(() => {
+      syncMoviesFromGitHub();
+    });
 
     const urlParams = new URLSearchParams(window.location.search);
     const paramDramaId = Number(urlParams.get("id"));
