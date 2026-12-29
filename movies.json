@@ -14,11 +14,14 @@
   {
     "id": 1798523964045,
     "title": "មហាកំពូលកណ្តឹងមាសរឿងមហាកំពូលកណ្តឹងមាស",
-    "category": "រឿង VIP",
+    "category": "រឿងសម័យ",
     "statusBadge": "ចេញថ្មី",
     "episodeInfo": "16:53:26",
     "poster": "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/main/58.jpg",
     "videoUrl": "https://t.me/c/4408049451/1704/1706",
-    "createdAt": "2026-12-29T05:59:24Z"
+    "createdAt": "2026-12-29T05:59:24Z",
+    "statusText": "VIP",
+    "cornerBadge": "ចេញថ្មី",
+    "updatedAt": "2026-12-29T07:00:18Z"
   }
 ]
