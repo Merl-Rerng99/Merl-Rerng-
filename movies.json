@@ -362,13 +362,14 @@
     "title": "ខ្ងុំបានក្លាយជាគ្រោះមហន្តរាយនៃពិភពអមតះ បញ្ចូលលុយនិងក្លាយជាខ្លាំង",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "8:33:06",
     "duration": "8:33:06",
     "poster": "https://merl-rerng.pages.dev/50.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:27:02Z"
   },
   {
     "id": 1798022214224,
