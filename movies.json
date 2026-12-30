@@ -43,12 +43,13 @@
     "title": "ហាត់សិល្ប៍លក្ខខណ្ឌខ្ញុំអាចបន្លំបាន",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "09:59:57",
     "poster": "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/main/75.jpg",
     "videoUrl": "",
-    "createdAt": "2026-12-29T09:59:11Z"
+    "createdAt": "2026-12-29T09:59:11Z",
+    "updatedAt": "2026-12-30T10:28:24Z"
   },
   {
     "id": 1798538322417,
