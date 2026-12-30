@@ -349,13 +349,14 @@
     "title": "ខ្ញុំអាចបង្កើតឧបសគ្គទាំង ៨១ យ៉ាង",
     "category": "រឿងសម័យ",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "09:42:18",
     "duration": "09:42:18",
     "poster": "https://merl-rerng.pages.dev/51.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:27:14Z"
   },
   {
     "id": 1798022263600,
