@@ -336,13 +336,14 @@
     "title": "កូនច្បងបាន់គូ៖ មួយដាបកាត់មេឃទាំង ៩ ជាន់",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "04:47:41",
     "duration": "04:47:41",
     "poster": "https://merl-rerng.pages.dev/52.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:27:32Z"
   },
   {
     "id": 1798022319536,
