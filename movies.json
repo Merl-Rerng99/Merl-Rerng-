@@ -300,13 +300,14 @@
     "title": "ហាត់សិល្ប៍នឿយហត់ពេក ខ្ញុំស្រាវជ្រាវវត្ថុវិសេសសិន",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "08:40:20",
     "duration": "08:40:20",
     "poster": "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/f311676aa53e2f871171510dd5df2c0d78309d0f/56.jpeg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:35:21Z"
   },
   {
     "id": 1798022549544,
