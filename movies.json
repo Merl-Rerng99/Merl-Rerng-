@@ -147,12 +147,13 @@
     "title": "ហាត់សិល្ប៍បាត់ឈាមកាន់តែខ្លាំង",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "09:31:22",
     "poster": "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/main/67.jpg",
     "videoUrl": "",
-    "createdAt": "2026-12-29T09:54:36Z"
+    "createdAt": "2026-12-29T09:54:36Z",
+    "updatedAt": "2026-12-30T10:30:11Z"
   },
   {
     "id": 1798537982798,
