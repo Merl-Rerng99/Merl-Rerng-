@@ -82,12 +82,13 @@
     "title": "ពងហ្វូនីកមួយគ្រាប់ ជួយខ្ញុំហក់ឡើងដល់មេឃខ្ពស់",
     "category": "រឿងទេវកថា",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "10:22:04",
     "poster": "https://raw.githubusercontent.com/Merl-Rerng99/Merl-Rerng-/main/72.jpg",
     "videoUrl": "",
-    "createdAt": "2026-12-29T09:57:31Z"
+    "createdAt": "2026-12-29T09:57:31Z",
+    "updatedAt": "2026-12-30T10:29:06Z"
   },
   {
     "id": 1798538220347,
