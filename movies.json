@@ -375,13 +375,14 @@
     "title": "និរទេស​ខ្លួន​ទៅ​កាន់​តំបន់​ព្រៃ​ភាគ​ខាងជើង",
     "category": "រឿងសម័យ",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "5:07:23",
     "duration": "5:07:23",
     "poster": "https://merl-rerng.pages.dev/49.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:26:42Z"
   },
   {
     "id": 1798022108368,
