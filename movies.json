@@ -312,13 +312,14 @@
     "title": "អ្នកប្រយុទ្ធជាន់ដី",
     "category": "រឿងសម័យ",
     "statusText": "កំពុងបញ្ចាំង",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "10:58:25",
     "duration": "10:58:25",
     "poster": "https://merl-rerng.pages.dev/55.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:31:04Z"
   },
   {
     "id": 1798022487544,
