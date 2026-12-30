@@ -340,13 +340,14 @@
     "title": "មួយរៀលឡើងមួយកម្រិត",
     "category": "រឿងសម័យ",
     "statusText": "VIP",
-    "statusBadge": "ឆាប់ៗនេះ",
-    "cornerBadge": "ឆាប់ៗនេះ",
+    "statusBadge": "",
+    "cornerBadge": "",
     "episodeInfo": "12:05:52",
     "duration": "12:05:52",
     "poster": "https://merl-rerng.pages.dev/53.jpg",
     "videoUrl": "",
-    "episodes": []
+    "episodes": [],
+    "updatedAt": "2026-12-30T10:34:57Z"
   },
   {
     "id": 1798022392088,
